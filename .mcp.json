@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "particle-studio": {
+      "command": "node",
+      "args": ["./package/server.cjs"],
+      "cwd": "."
+    }
+  }
+}

@@ -1,0 +1,840 @@
+[
+  {
+    "version": 1,
+    "name": "聚集爆发",
+    "effect": "collectBurstPremium",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "color": 6678271,
+      "intensity": 1
+    },
+    "texture": {
+      "kind": "star",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "精品烟花",
+    "effect": "fireworkPremium",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "color": 16746331,
+      "intensity": 1
+    },
+    "texture": {
+      "kind": "star",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "奖励揭晓",
+    "effect": "rewardRevealPremium",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "color": 16765286,
+      "intensity": 1
+    },
+    "texture": {
+      "kind": "star",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "金币喷射",
+    "effect": "coin",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "mode": "single",
+      "baseExt": {
+        "alpha": {
+          "start": 1,
+          "end": 1
+        },
+        "scale": {
+          "start": 0.25,
+          "end": 0.2,
+          "minimumScaleMultiplier": 1
+        },
+        "color": {
+          "start": "#ffffff",
+          "end": "#ffffff"
+        },
+        "speed": {
+          "start": 565,
+          "end": 0,
+          "minimumSpeedMultiplier": 1.5
+        },
+        "acceleration": {
+          "x": 0,
+          "y": 1500
+        },
+        "maxSpeed": 0,
+        "startRotation": {
+          "min": 200,
+          "max": 350
+        },
+        "noRotation": false,
+        "rotationSpeed": {
+          "min": 500,
+          "max": 0
+        },
+        "lifetime": {
+          "min": 1,
+          "max": 1.5
+        },
+        "blendMode": "normal",
+        "frequency": 0.01,
+        "emitterLifetime": -1,
+        "maxParticles": 100,
+        "addAtBack": false,
+        "spawnType": "rect",
+        "spawnRect": {
+          "x": -10,
+          "y": 0,
+          "w": 20,
+          "h": 0
+        },
+        "spawnCircle": {
+          "x": 0,
+          "y": 0,
+          "r": 40,
+          "minR": 24
+        },
+        "particlesPerWave": 0
+      }
+    },
+    "texture": {
+      "kind": "coin",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "钞票喷射",
+    "effect": "money",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "mode": "single",
+      "baseExt": {
+        "alpha": {
+          "start": 1,
+          "end": 1
+        },
+        "scale": {
+          "start": 0.25,
+          "end": 0.45,
+          "minimumScaleMultiplier": 2.5
+        },
+        "color": {
+          "start": "#ffffff",
+          "end": "#ffffff"
+        },
+        "speed": {
+          "start": 60,
+          "end": 20,
+          "minimumSpeedMultiplier": 2
+        },
+        "acceleration": {
+          "x": 0,
+          "y": 250
+        },
+        "maxSpeed": 0,
+        "startRotation": {
+          "min": 80,
+          "max": 100
+        },
+        "noRotation": false,
+        "rotationSpeed": {
+          "min": 80,
+          "max": 220
+        },
+        "lifetime": {
+          "min": 2,
+          "max": 2
+        },
+        "blendMode": "normal",
+        "frequency": 0.04,
+        "emitterLifetime": -1,
+        "maxParticles": 80,
+        "addAtBack": false,
+        "spawnType": "rect",
+        "spawnRect": {
+          "x": -187.5,
+          "y": -333.5,
+          "w": 375,
+          "h": 0
+        },
+        "spawnCircle": {
+          "x": 0,
+          "y": 0,
+          "r": 40
+        },
+        "particlesPerWave": 1
+      }
+    },
+    "texture": {
+      "kind": "bill",
+      "color": "#8ed9ae",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "彩带喷射",
+    "effect": "ribbon",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 282,
+      "baseExt": {
+        "alpha": {
+          "start": 1,
+          "end": 0.5
+        },
+        "scale": {
+          "start": 0.7,
+          "end": 0.7,
+          "minimumScaleMultiplier": 1.5
+        },
+        "color": {
+          "start": "#ffffff",
+          "end": "#ffffff"
+        },
+        "speed": {
+          "start": 400,
+          "end": 0,
+          "minimumSpeedMultiplier": 2.5
+        },
+        "acceleration": {
+          "x": 0,
+          "y": 600
+        },
+        "maxSpeed": 0,
+        "noRotation": false,
+        "rotationSpeed": {
+          "min": 180,
+          "max": 320
+        },
+        "lifetime": {
+          "min": 1.5,
+          "max": 2
+        },
+        "blendMode": "normal",
+        "frequency": 0.048,
+        "emitterLifetime": -1,
+        "maxParticles": 40,
+        "addAtBack": false,
+        "spawnType": "rect",
+        "spawnRect": {
+          "x": -40,
+          "y": -40,
+          "w": 80,
+          "h": 0
+        },
+        "spawnCircle": {
+          "x": 0,
+          "y": 0,
+          "r": 40
+        },
+        "particlesPerWave": 1
+      }
+    },
+    "texture": {
+      "kind": "ribbon",
+      "color": "#c1a3ff",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "樱花",
+    "effect": "sakura",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 375,
+      "y": 0,
+      "baseExt": {
+        "alpha": {
+          "start": 0.95,
+          "end": 0.85
+        },
+        "scale": {
+          "start": 0.3,
+          "end": 0.3,
+          "minimumScaleMultiplier": 1
+        },
+        "color": {
+          "start": "#ffffff",
+          "end": "#ffffff"
+        },
+        "speed": {
+          "start": 120,
+          "end": 60,
+          "minimumSpeedMultiplier": 1.6
+        },
+        "acceleration": {
+          "x": -120,
+          "y": 220
+        },
+        "maxSpeed": 0,
+        "startRotation": {
+          "min": 120,
+          "max": 160
+        },
+        "noRotation": false,
+        "rotationSpeed": {
+          "min": 60,
+          "max": 180
+        },
+        "lifetime": {
+          "min": 3,
+          "max": 5
+        },
+        "blendMode": "normal",
+        "frequency": 0.2,
+        "emitterLifetime": -1,
+        "maxParticles": 160,
+        "addAtBack": false,
+        "spawnType": "rect",
+        "spawnRect": {
+          "x": -80,
+          "y": -20,
+          "w": 300,
+          "h": 0
+        },
+        "spawnCircle": {
+          "x": 0,
+          "y": 0,
+          "r": 40
+        },
+        "particlesPerWave": 1
+      }
+    },
+    "texture": {
+      "kind": "petal",
+      "color": "#ffb7d5",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "中奖爆发",
+    "effect": "winnerBurst",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "baseExt": {
+        "alpha": {
+          "start": 1,
+          "end": 0
+        },
+        "scale": {
+          "start": 0.28,
+          "end": 0.08,
+          "minimumScaleMultiplier": 1
+        },
+        "color": {
+          "start": "#fff9d4",
+          "end": "#ffcf6b"
+        },
+        "speed": {
+          "start": 560,
+          "end": 180,
+          "minimumSpeedMultiplier": 0.8
+        },
+        "acceleration": {
+          "x": 0,
+          "y": 980
+        },
+        "maxSpeed": 0,
+        "noRotation": false,
+        "rotationSpeed": {
+          "min": -260,
+          "max": 260
+        },
+        "lifetime": {
+          "min": 0.7,
+          "max": 1.12
+        },
+        "blendMode": "add",
+        "frequency": 0.0018,
+        "emitterLifetime": 0.16,
+        "maxParticles": 160,
+        "addAtBack": false,
+        "spawnType": "rect",
+        "spawnRect": {
+          "x": -24,
+          "y": -216,
+          "w": 48,
+          "h": 36
+        },
+        "spawnCircle": {
+          "x": 0,
+          "y": 0,
+          "r": 40
+        },
+        "particlesPerWave": 1
+      }
+    },
+    "texture": {
+      "kind": "star",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "金币爆开",
+    "effect": "canvasCoin",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "baseExt": {
+        "count": 40,
+        "duration": 1200,
+        "gravity": 0.16,
+        "drag": 0.985,
+        "minScale": 0.28,
+        "maxScale": 0.55,
+        "minSpeed": 6,
+        "maxSpeed": 15,
+        "startRadius": 10,
+        "fadeStart": 0.55,
+        "rotateSpeedMin": -8,
+        "rotateSpeedMax": 8
+      }
+    },
+    "texture": {
+      "kind": "coin",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "星星扩散",
+    "effect": "canvasStar",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "baseExt": {
+        "count": 32,
+        "duration": 1400,
+        "minScale": 0.005,
+        "maxScale": 0.2,
+        "minSpeed": 120,
+        "maxSpeed": 520,
+        "gravity": 0,
+        "trailLength": 4000,
+        "startRadius": 40,
+        "fakeGlow": true,
+        "fakeGlowScale": 1.12,
+        "fakeGlowAlpha": 1,
+        "trailAlpha": 0.5,
+        "blendMode": "lighter",
+        "rotationMode": "random",
+        "rotationDeg": 0,
+        "rotationMinDeg": 0,
+        "rotationMaxDeg": 360,
+        "rotateSpeedDeg": null,
+        "rotateSpeedMinDeg": -120,
+        "rotateSpeedMaxDeg": 120,
+        "opacity": 1,
+        "minOpacity": 0.4,
+        "maxOpacity": 0.9,
+        "fadeStart": 0.2,
+        "scaleAnim": true,
+        "startScaleRatio": 1.5,
+        "midScaleRatio": 1,
+        "endScaleRatio": 0.5,
+        "scaleMidProgress": 0.5,
+        "scaleEasing": "ease-in"
+      }
+    },
+    "texture": {
+      "kind": "star",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "烟花爆炸",
+    "effect": "canvasFirework",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "baseExt": {
+        "count": 36,
+        "duration": 1800,
+        "completeDuration": 220,
+        "burstDuration": 420,
+        "minScale": 0.04,
+        "maxScale": 0.18,
+        "minSpeed": 180,
+        "maxSpeed": 520,
+        "gravity": 520,
+        "burstDamping": 0.985,
+        "trailLength": 10,
+        "startRadius": 6,
+        "fakeGlow": true,
+        "fakeGlowScale": 1.08,
+        "fakeGlowAlpha": 0.18,
+        "trailAlpha": 0.18,
+        "blendMode": "lighter",
+        "rotationMode": "random",
+        "rotationDeg": 0,
+        "rotationMinDeg": 0,
+        "rotationMaxDeg": 360,
+        "rotateSpeedDeg": null,
+        "rotateSpeedMinDeg": -160,
+        "rotateSpeedMaxDeg": 160,
+        "opacity": 1,
+        "minOpacity": 0.65,
+        "maxOpacity": 1,
+        "fadeStart": 0.55,
+        "scaleAnim": true,
+        "startScaleRatio": 1.2,
+        "midScaleRatio": 1,
+        "endScaleRatio": 0.55,
+        "scaleMidProgress": 0.3,
+        "scaleEasing": "ease-out"
+      }
+    },
+    "texture": {
+      "kind": "glow",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "放射光线",
+    "effect": "canvasBurstRay",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "baseExt": {
+        "duration": 1600,
+        "emitInterval": 60,
+        "rayBatchCount": 10,
+        "rayLifeMin": 700,
+        "rayLifeMax": 1200,
+        "rayMinSpeed": 200,
+        "rayMaxSpeed": 400,
+        "rayMinLength": 80,
+        "rayMaxLength": 220,
+        "rayMinWidth": 1.2,
+        "rayMaxWidth": 3.2,
+        "rayDrag": 0.992,
+        "startRadius": 12,
+        "headUseImage": true,
+        "headMinSize": 2,
+        "headMaxSize": 5,
+        "headAlpha": 1,
+        "fakeGlow": true,
+        "fakeGlowScale": 1.35,
+        "fakeGlowAlpha": 0.22,
+        "trailLength": 10,
+        "trailAlpha": 0.18,
+        "blendMode": "lighter",
+        "colors": [
+          "#2fd7ff",
+          "#4d78ff",
+          "#7c5cff",
+          "#b95dff",
+          "#ffd36b"
+        ],
+        "sparkEnabled": true,
+        "sparkStartRatio": 0.35,
+        "sparkInterval": 60,
+        "sparkBatchCount": 18,
+        "sparkLifeMin": 450,
+        "sparkLifeMax": 1000,
+        "sparkMinSpeed": 160,
+        "sparkMaxSpeed": 560,
+        "sparkMinSize": 1,
+        "sparkMaxSize": 3.6,
+        "sparkAlpha": 0.9,
+        "sparkColors": [
+          "#7ce8ff",
+          "#8f57ff",
+          "#4ca6ff",
+          "#ffd36b",
+          "#ffffff"
+        ],
+        "rotationMode": "direction",
+        "rotationDeg": 0,
+        "rotationMinDeg": 0,
+        "rotationMaxDeg": 360,
+        "rotateSpeedDeg": null,
+        "rotateSpeedMinDeg": -120,
+        "rotateSpeedMaxDeg": 120,
+        "opacity": 1,
+        "minOpacity": 0.55,
+        "maxOpacity": 1,
+        "fadeStart": 0.45,
+        "sparkFadeStart": 0.35,
+        "headScaleAnim": true,
+        "startScaleRatio": 1.1,
+        "midScaleRatio": 1,
+        "endScaleRatio": 0.65,
+        "scaleMidProgress": 0.28,
+        "scaleEasing": "ease-out"
+      }
+    },
+    "texture": {
+      "kind": "glow",
+      "color": "#ffffff",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "金色光斑",
+    "effect": "canvasGoldBokeh",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "baseExt": {
+        "count": 110,
+        "bokehCount": 34,
+        "minSize": 0.8,
+        "maxSize": 2.8,
+        "minBokehSize": 22,
+        "maxBokehSize": 88,
+        "speed": 0.18,
+        "dotSpeedRatio": 1,
+        "bokehSpeedRatio": 0.38,
+        "randomMove": true,
+        "directionChangeSpeed": 0.45,
+        "directionSmooth": 0.025,
+        "floatRange": 0.35,
+        "opacity": 0.85,
+        "minOpacity": 0.2,
+        "maxOpacity": 0.9,
+        "color": "#ffd36a",
+        "glowColor": "#ffcc66",
+        "bokehOpacity": 0.26,
+        "twinkleSpeedMin": 0.25,
+        "twinkleSpeedMax": 0.85,
+        "alphaSmooth": 0.045,
+        "fullScreenSpread": true,
+        "topWeight": 0.4,
+        "middleWeight": 0.35,
+        "bottomWeight": 0.25,
+        "flowDirection": "free",
+        "duration": -1,
+        "blendMode": "lighter",
+        "dprLimit": 1.5
+      }
+    },
+    "texture": {
+      "kind": "star",
+      "color": "#ffd166",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  },
+  {
+    "version": 1,
+    "name": "彩带飘落",
+    "effect": "canvasRibbonFall",
+    "base": {
+      "w": 375,
+      "h": 667
+    },
+    "options": {
+      "x": 187.5,
+      "y": 333.5,
+      "baseExt": {
+        "count": 90,
+        "duration": -1,
+        "minW": 32,
+        "maxW": 65,
+        "minH": 16,
+        "maxH": 36,
+        "speed": 1.25,
+        "minSpeed": 0.45,
+        "maxSpeed": 1.65,
+        "swing": 0.8,
+        "swingSpeedMin": 0.6,
+        "swingSpeedMax": 1.8,
+        "rotationSpeedMin": -0.08,
+        "rotationSpeedMax": 0.08,
+        "minDepth": 0.25,
+        "maxDepth": 1,
+        "minScale": 0.45,
+        "maxScale": 1.35,
+        "blurRatio": 0.42,
+        "maxBlur": 2.8,
+        "blurByDepth": true,
+        "opacity": 1,
+        "minOpacity": 0.35,
+        "maxOpacity": 1,
+        "lifeFade": true,
+        "colors": [
+          "#ff4d6d",
+          "#ffb703",
+          "#ffd166",
+          "#06d6a0",
+          "#4cc9f0",
+          "#4361ee",
+          "#b5179e",
+          "#f72585",
+          "#ffffff"
+        ],
+        "highlight": true,
+        "curve": true,
+        "blendMode": "source-over",
+        "mode": "fall",
+        "originX": null,
+        "originY": null,
+        "burstSpeedMin": 4.2,
+        "burstSpeedMax": 8.5,
+        "burstAngleMin": 205,
+        "burstAngleMax": 335,
+        "gravity": 0.34,
+        "burstDamping": 0.985,
+        "burstStartRadius": 18,
+        "dprLimit": 1.5
+      }
+    },
+    "texture": {
+      "kind": "ribbon",
+      "color": "#c1a3ff",
+      "data": null
+    },
+    "target": {
+      "component": "",
+      "ref": "fx"
+    },
+    "notes": ""
+  }
+]

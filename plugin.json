@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "particle-studio",
+  "version": "0.5.1",
+  "description": "独立粒子预览与调试工具，支持中英文参数、自然语言调整和添加 Codex 上下文。",
+  "author": {
+    "name": "Particle Studio"
+  },
+  "keywords": [
+    "particles",
+    "okspin",
+    "inspector",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "粒子编辑器",
+        "shortDescription": "预览、调整粒子并添加到 Codex 上下文",
+        "longDescription": "复用 OKSpin ParticleEffects 引擎，在中英文参数面板和实时预览中调整粒子，支持自然语言编辑。",
+        "developerName": "Particle Studio",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "./assets/logo.svg",
+        "composerIcon": "./assets/logo.svg"
+      }
+    }
+  }
+}

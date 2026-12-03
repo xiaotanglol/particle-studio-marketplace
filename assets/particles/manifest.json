@@ -1,0 +1,141 @@
+{
+  "petals": [
+    {
+      "file": "petals/petals-01.webp",
+      "width": 20,
+      "height": 32,
+      "bytes": 652,
+      "sha256": "7f5eb1cfa25f7679a730d3151a779c2d8fc39e4a2fdcb56959fad3c85c329c4c"
+    },
+    {
+      "file": "petals/petals-02.webp",
+      "width": 42,
+      "height": 41,
+      "bytes": 1186,
+      "sha256": "e7375c782f5982f150b2ca7f3eb0718b2569e6bbba542dfd0999c50236c07249"
+    },
+    {
+      "file": "petals/petals-03.webp",
+      "width": 60,
+      "height": 50,
+      "bytes": 1806,
+      "sha256": "cdd16a4f62c5a72b995f29f71eed22c8e5420fac9dc252d38aa03b1ce0e8d4f2"
+    },
+    {
+      "file": "petals/petals-04.webp",
+      "width": 83,
+      "height": 45,
+      "bytes": 2130,
+      "sha256": "c943129cdc04010c4b84aa5ea97098ad9e2654d8bf43eb0651cf6cde5adbbb0f"
+    }
+  ],
+  "bills": [
+    {
+      "file": "bills/bills-01.webp",
+      "width": 77,
+      "height": 33,
+      "bytes": 1152,
+      "sha256": "2d5140c2d684a89631cc5d91b70c58bd3fdc8fbf56e6d1a959fc4631d4c98e43"
+    },
+    {
+      "file": "bills/bills-02.webp",
+      "width": 71,
+      "height": 52,
+      "bytes": 1432,
+      "sha256": "b247510eeef2582e60c46a5af4c45b21e71233ca3507bf56575e9d1935e41c4f"
+    },
+    {
+      "file": "bills/bills-03.webp",
+      "width": 66,
+      "height": 97,
+      "bytes": 1974,
+      "sha256": "d81f05a86aa6a98963b5d79bbb95916eaa415967fcc2968c58db4e97c309450b"
+    },
+    {
+      "file": "bills/bills-04.webp",
+      "width": 111,
+      "height": 48,
+      "bytes": 1890,
+      "sha256": "a91e98f2b4284276918786c7bbfe5103e8a1eb24d553b5bf4c7e23e54ea794f3"
+    },
+    {
+      "file": "bills/bills-05.webp",
+      "width": 66,
+      "height": 97,
+      "bytes": 2030,
+      "sha256": "d5f09305f4160c157d413f43662edf2b2f90c37163bf2e45d1b400492b4aa692"
+    }
+  ],
+  "confetti": [
+    {
+      "file": "confetti/confetti-01.webp",
+      "width": 29,
+      "height": 33,
+      "bytes": 812,
+      "sha256": "c6491defec9086255ca71857eb912bb57b4709b950aa5b9f335fc0721838a457"
+    },
+    {
+      "file": "confetti/confetti-02.webp",
+      "width": 35,
+      "height": 41,
+      "bytes": 824,
+      "sha256": "79bf250f5827824d6fadd0c8cc11d759f717d7ba2ef9dc84cc83b6f6f893b193"
+    },
+    {
+      "file": "confetti/confetti-03.webp",
+      "width": 64,
+      "height": 62,
+      "bytes": 1578,
+      "sha256": "eb7a2855d8fd84765b2ea4cb88a79656236dc4447b98d3ff787856b1e64015c1"
+    },
+    {
+      "file": "confetti/confetti-04.webp",
+      "width": 29,
+      "height": 24,
+      "bytes": 464,
+      "sha256": "73abe371e54de0b4bc5a0cfd91b47b42d87618adcf6b6aeb392f03b9b1248018"
+    },
+    {
+      "file": "confetti/confetti-05.webp",
+      "width": 27,
+      "height": 46,
+      "bytes": 782,
+      "sha256": "b25df0c34185b4aea9a00f926d81988a191baac81845f3bcc4b56807c9720047"
+    },
+    {
+      "file": "confetti/confetti-06.webp",
+      "width": 41,
+      "height": 40,
+      "bytes": 972,
+      "sha256": "336875f0f46b4893353e4c017f15beccb68e633c9517291ad79512568020c869"
+    },
+    {
+      "file": "confetti/confetti-07.webp",
+      "width": 30,
+      "height": 31,
+      "bytes": 696,
+      "sha256": "8e9a961e6d40a117f3009774c17aab04fc0f04af54068d7813a5dbf1ef0ffbc3"
+    },
+    {
+      "file": "confetti/confetti-08.webp",
+      "width": 40,
+      "height": 30,
+      "bytes": 940,
+      "sha256": "cac1bb8d072643483207568d74f1b56c532ae0b46b8af4b055856a63f860f233"
+    },
+    {
+      "file": "confetti/confetti-09.webp",
+      "width": 37,
+      "height": 19,
+      "bytes": 764,
+      "sha256": "9893dbc6252f688321fc16fe9b329a3f360ebbbd9950e3c2bc64dcbb8fa9d47a"
+    },
+    {
+      "file": "confetti/confetti-10.webp",
+      "width": 30,
+      "height": 32,
+      "bytes": 764,
+      "sha256": "8a714f6e44729c51437615b391ea8d74583c33822bc1dd234b475d289ab71770"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "particle-studio",
+  "interface": { "displayName": "Particle Studio 粒子工具" },
+  "plugins": [{
+    "name": "particle-studio",
+    "source": { "source": "local", "path": "./" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Developer Tools"
+  }]
+}

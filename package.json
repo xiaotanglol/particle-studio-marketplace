@@ -1,0 +1,18 @@
+{
+  "name": "particle-studio",
+  "version": "0.5.1",
+  "description": "独立粒子预览与调试工具，支持中英文参数、自然语言调参和 Codex 插件市场接入。",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaotanglol/particle-studio-marketplace.git"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node package/server.cjs --web",
+    "mcp": "node package/server.cjs"
+  }
+}
