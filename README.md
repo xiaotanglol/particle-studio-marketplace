@@ -50,6 +50,24 @@ codex plugin list --marketplace particle-studio --json
 
 如果以前添加过同名的私有市场，请使用市场管理界面将该市场来源改为本页公开地址；这与新用户首次安装是不同情况。不要把 GitHub 密码或 token 填进市场地址。
 
+## 下载 ZIP 安装（Git 下载超时时可用）
+
+如果添加 Git 仓库市场时一直出现连接重置或超时，可以改用公开 ZIP。这条路径已验证匿名下载、插件安装及启动，不需要 GitHub 账号。
+
+1. [下载公开插件 ZIP](https://codeload.github.com/xiaotanglol/particle-studio-marketplace/zip/refs/heads/main)。
+2. 解压到固定目录，例如 `D:\Tools\particle-studio-marketplace-main`。选择包含 `README.md`、`package` 文件夹的那一层目录，不要选择 ZIP 文件本身。
+3. 打开“添加插件市场”，在“来源”填写这个本地目录，Git 引用和稀疏路径均留空。
+4. 添加后进入 **Particle Studio 粒子工具**，安装并启用 **粒子编辑器**。
+
+Node.js 仍需可用。ZIP 安装不通过 Git 克隆；后续更新需要重新下载发行包并在桌面端刷新相应本地市场。
+
+命令行用户可将第一条命令的路径替换为实际解压目录：
+
+```powershell
+codex plugin marketplace add "D:\Tools\particle-studio-marketplace-main"
+codex plugin add particle-studio@particle-studio
+```
+
 ## 打开与使用
 
 在聊天中输入“打开粒子编辑器”，也可在右侧新标签页的“打开”菜单里查找粒子编辑器入口。
